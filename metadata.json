@@ -1,0 +1,6 @@
+{
+  "name": "Gerenciador de Projetos",
+  "description": "Sistema completo para gerenciar projetos, compromissos, rastreamento de horas, equipe/subordinados e exportação de dados integrada para Excel e Power BI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
